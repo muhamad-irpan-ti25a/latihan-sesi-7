@@ -1,9 +1,8 @@
 total_belanja = int(input("masukkan total belanja :"))
 ongkir = int(input("masukkan ongkir :"))
-member = input("masukkan meber premium (Ya / Tidak :)")
+member = input("masukkan meber premium: ")
 hari = input("masukkan hari :")
 
-#promo ongkir 
 if total_belanja >= 400000:
     ongkir_disc = 1.0
 elif total_belanja >= 250000:
@@ -15,7 +14,6 @@ else:
 
 promo_ongkir = ongkir - (ongkir * ongkir_disc)
 
-#cashback
 
 if total_belanja >= 300000:
     cashback = 0.10
@@ -26,7 +24,6 @@ elif total_belanja >= 100000 :
 else:
     cashback = 0
 
-#tambahan cashback
 
 if member.lower() == "ya":
     cashback += 0.05
@@ -34,7 +31,6 @@ if member.lower() == "ya":
 if hari.lower() == "sabtu":
     cashback += 0.03
 
-#batas cashback
 
 if cashback >= 0.15:
     cashback = 0.15
